@@ -1,0 +1,8 @@
+numpy>=2.2
+pandas>=2.2
+scikit-learn>=1.7
+scipy>=1.15
+matplotlib>=3.10
+joblib>=1.5
+# network study only (GPU recommended)
+torch>=2.6

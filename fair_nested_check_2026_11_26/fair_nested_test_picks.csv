@@ -1,0 +1,8 @@
+Group,Property,Setting_picked_for_test
+Mechanical,ElasticModulus_GPa,"('linear', 0.0, 15.0, 'gbr')"
+Mechanical,ImpactEnergy_kJm2,"('linear', 0.0, 40.0, 'gbr')"
+Mechanical,StorageModulus_GPa,"('linear', 0.0, 15.0, 'lap')"
+Mechanical,LossModulus_MPa,"('linear', 0.0, 15.0, 'lap')"
+Mechanical,Tg_C,"('rational', (8.0, 8.0), 40.0, 'gbr')"
+Electromagnetic,Absorbance_dB,"(0.0, 8.0, 'gbr')"
+Electromagnetic,Attenuation_S21_dB,"(0.0, 3.0, 'gbr')"

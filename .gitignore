@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.log
+*.err
+*.pid
+checkpoint.pkl
+queue_state*.json
+composite_extrapolation/results_extrapolation/run_*/
+composite_extrapolation/results_extrapolation/model_*/weights/
+composite_extrapolation/saved_models/
+mechanical_adaptive_pooling_test/results/*
+!mechanical_adaptive_pooling_test/results/run_2026-11-25_15-48-15_238029/

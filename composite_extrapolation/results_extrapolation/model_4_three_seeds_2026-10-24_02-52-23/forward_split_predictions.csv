@@ -1,0 +1,141 @@
+Group,Model,Sample_ID,Composition,Target,Measured,Predicted
+Electromagnetic,Pair 1: SiLU + MSE,4,Epoxy-1Fe-7CNT,Absorbance_dB,32.0,29.445091247558594
+Electromagnetic,Pair 1: SiLU + MSE,4,Epoxy-1Fe-7CNT,Attenuation_S21_dB,63.0,56.29664993286133
+Electromagnetic,Pair 1: SiLU + MSE,7,Epoxy-1Fe-7Graphene,Absorbance_dB,30.0,29.09625244140625
+Electromagnetic,Pair 1: SiLU + MSE,7,Epoxy-1Fe-7Graphene,Attenuation_S21_dB,59.0,57.160186767578125
+Electromagnetic,Pair 1: SiLU + MSE,17,Epoxy-1FeMnSi-7CNT,Absorbance_dB,30.0,26.052236557006836
+Electromagnetic,Pair 1: SiLU + MSE,17,Epoxy-1FeMnSi-7CNT,Attenuation_S21_dB,59.0,51.73835372924805
+Electromagnetic,Pair 1: SiLU + MSE,21,Epoxy-1FeNiCo-7CNT,Absorbance_dB,29.0,27.3127384185791
+Electromagnetic,Pair 1: SiLU + MSE,21,Epoxy-1FeNiCo-7CNT,Attenuation_S21_dB,60.0,53.94117736816406
+Electromagnetic,Pair 2: Tanh + MSE,4,Epoxy-1Fe-7CNT,Absorbance_dB,32.0,29.399744033813477
+Electromagnetic,Pair 2: Tanh + MSE,4,Epoxy-1Fe-7CNT,Attenuation_S21_dB,63.0,56.498687744140625
+Electromagnetic,Pair 2: Tanh + MSE,7,Epoxy-1Fe-7Graphene,Absorbance_dB,30.0,29.386167526245117
+Electromagnetic,Pair 2: Tanh + MSE,7,Epoxy-1Fe-7Graphene,Attenuation_S21_dB,59.0,57.346435546875
+Electromagnetic,Pair 2: Tanh + MSE,17,Epoxy-1FeMnSi-7CNT,Absorbance_dB,30.0,26.236780166625977
+Electromagnetic,Pair 2: Tanh + MSE,17,Epoxy-1FeMnSi-7CNT,Attenuation_S21_dB,59.0,51.86271286010742
+Electromagnetic,Pair 2: Tanh + MSE,21,Epoxy-1FeNiCo-7CNT,Absorbance_dB,29.0,27.581253051757812
+Electromagnetic,Pair 2: Tanh + MSE,21,Epoxy-1FeNiCo-7CNT,Attenuation_S21_dB,60.0,54.04521560668945
+Electromagnetic,Baseline: nearest tested sample,4,Epoxy-1Fe-7CNT,Absorbance_dB,32.0,30.0
+Electromagnetic,Baseline: nearest tested sample,4,Epoxy-1Fe-7CNT,Attenuation_S21_dB,63.0,55.0
+Electromagnetic,Baseline: nearest tested sample,7,Epoxy-1Fe-7Graphene,Absorbance_dB,30.0,27.0
+Electromagnetic,Baseline: nearest tested sample,7,Epoxy-1Fe-7Graphene,Attenuation_S21_dB,59.0,55.0
+Electromagnetic,Baseline: nearest tested sample,17,Epoxy-1FeMnSi-7CNT,Absorbance_dB,30.0,25.0
+Electromagnetic,Baseline: nearest tested sample,17,Epoxy-1FeMnSi-7CNT,Attenuation_S21_dB,59.0,50.0
+Electromagnetic,Baseline: nearest tested sample,21,Epoxy-1FeNiCo-7CNT,Absorbance_dB,29.0,26.0
+Electromagnetic,Baseline: nearest tested sample,21,Epoxy-1FeNiCo-7CNT,Attenuation_S21_dB,60.0,54.0
+Electromagnetic,Baseline: ridge regression,4,Epoxy-1Fe-7CNT,Absorbance_dB,32.0,29.64356486701172
+Electromagnetic,Baseline: ridge regression,4,Epoxy-1Fe-7CNT,Attenuation_S21_dB,63.0,57.00336655236665
+Electromagnetic,Baseline: ridge regression,7,Epoxy-1Fe-7Graphene,Absorbance_dB,30.0,30.793123497720376
+Electromagnetic,Baseline: ridge regression,7,Epoxy-1Fe-7Graphene,Attenuation_S21_dB,59.0,59.94661863352237
+Electromagnetic,Baseline: ridge regression,17,Epoxy-1FeMnSi-7CNT,Absorbance_dB,30.0,27.608699011344036
+Electromagnetic,Baseline: ridge regression,17,Epoxy-1FeMnSi-7CNT,Attenuation_S21_dB,59.0,54.057537624152815
+Electromagnetic,Baseline: ridge regression,21,Epoxy-1FeNiCo-7CNT,Absorbance_dB,29.0,29.198357977240626
+Electromagnetic,Baseline: ridge regression,21,Epoxy-1FeNiCo-7CNT,Attenuation_S21_dB,60.0,56.600991969587355
+Electromagnetic,Baseline: log-saturating fit along the series,4,Epoxy-1Fe-7CNT,Absorbance_dB,32.0,37.133273277748344
+Electromagnetic,Baseline: log-saturating fit along the series,4,Epoxy-1Fe-7CNT,Attenuation_S21_dB,63.0,69.82719706862926
+Electromagnetic,Baseline: log-saturating fit along the series,7,Epoxy-1Fe-7Graphene,Absorbance_dB,30.0,34.148002860949035
+Electromagnetic,Baseline: log-saturating fit along the series,7,Epoxy-1Fe-7Graphene,Attenuation_S21_dB,59.0,69.1379240871746
+Electromagnetic,Baseline: log-saturating fit along the series,17,Epoxy-1FeMnSi-7CNT,Absorbance_dB,30.0,31.243701802210143
+Electromagnetic,Baseline: log-saturating fit along the series,17,Epoxy-1FeMnSi-7CNT,Attenuation_S21_dB,59.0,62.41572757865889
+Electromagnetic,Baseline: log-saturating fit along the series,21,Epoxy-1FeNiCo-7CNT,Absorbance_dB,29.0,32.703217123179925
+Electromagnetic,Baseline: log-saturating fit along the series,21,Epoxy-1FeNiCo-7CNT,Attenuation_S21_dB,60.0,67.09027097691289
+Mechanical,Pair 1: Tanh + MSE,4,Epoxy-1Fe-7CNT,ElasticModulus_GPa,4.15,3.8943583965301514
+Mechanical,Pair 1: Tanh + MSE,4,Epoxy-1Fe-7CNT,ImpactEnergy_kJm2,55.0,50.62553787231445
+Mechanical,Pair 1: Tanh + MSE,4,Epoxy-1Fe-7CNT,StorageModulus_GPa,6.9,6.56224250793457
+Mechanical,Pair 1: Tanh + MSE,4,Epoxy-1Fe-7CNT,LossModulus_MPa,470.0,450.336181640625
+Mechanical,Pair 1: Tanh + MSE,4,Epoxy-1Fe-7CNT,Tg_C,67.0,59.192867279052734
+Mechanical,Pair 1: Tanh + MSE,7,Epoxy-1Fe-7Graphene,ElasticModulus_GPa,4.05,3.9365291595458984
+Mechanical,Pair 1: Tanh + MSE,7,Epoxy-1Fe-7Graphene,ImpactEnergy_kJm2,53.0,52.648651123046875
+Mechanical,Pair 1: Tanh + MSE,7,Epoxy-1Fe-7Graphene,StorageModulus_GPa,6.9,6.565892696380615
+Mechanical,Pair 1: Tanh + MSE,7,Epoxy-1Fe-7Graphene,LossModulus_MPa,465.0,451.0392150878906
+Mechanical,Pair 1: Tanh + MSE,7,Epoxy-1Fe-7Graphene,Tg_C,64.0,58.74302673339844
+Mechanical,Pair 1: Tanh + MSE,17,Epoxy-1FeMnSi-7CNT,ElasticModulus_GPa,3.9,3.7786285877227783
+Mechanical,Pair 1: Tanh + MSE,17,Epoxy-1FeMnSi-7CNT,ImpactEnergy_kJm2,49.0,49.25732421875
+Mechanical,Pair 1: Tanh + MSE,17,Epoxy-1FeMnSi-7CNT,StorageModulus_GPa,6.5,6.362305164337158
+Mechanical,Pair 1: Tanh + MSE,17,Epoxy-1FeMnSi-7CNT,LossModulus_MPa,450.0,441.2715759277344
+Mechanical,Pair 1: Tanh + MSE,17,Epoxy-1FeMnSi-7CNT,Tg_C,59.0,52.62693786621094
+Mechanical,Pair 1: Tanh + MSE,21,Epoxy-1FeNiCo-7CNT,ElasticModulus_GPa,4.2,3.919644594192505
+Mechanical,Pair 1: Tanh + MSE,21,Epoxy-1FeNiCo-7CNT,ImpactEnergy_kJm2,55.0,51.28863525390625
+Mechanical,Pair 1: Tanh + MSE,21,Epoxy-1FeNiCo-7CNT,StorageModulus_GPa,6.6,6.43030309677124
+Mechanical,Pair 1: Tanh + MSE,21,Epoxy-1FeNiCo-7CNT,LossModulus_MPa,444.0,442.9864196777344
+Mechanical,Pair 1: Tanh + MSE,21,Epoxy-1FeNiCo-7CNT,Tg_C,61.0,54.75850296020508
+Mechanical,Pair 2: ELU + MSE,4,Epoxy-1Fe-7CNT,ElasticModulus_GPa,4.15,3.8590774536132812
+Mechanical,Pair 2: ELU + MSE,4,Epoxy-1Fe-7CNT,ImpactEnergy_kJm2,55.0,50.29670715332031
+Mechanical,Pair 2: ELU + MSE,4,Epoxy-1Fe-7CNT,StorageModulus_GPa,6.9,6.510171413421631
+Mechanical,Pair 2: ELU + MSE,4,Epoxy-1Fe-7CNT,LossModulus_MPa,470.0,447.2647705078125
+Mechanical,Pair 2: ELU + MSE,4,Epoxy-1Fe-7CNT,Tg_C,67.0,57.630767822265625
+Mechanical,Pair 2: ELU + MSE,7,Epoxy-1Fe-7Graphene,ElasticModulus_GPa,4.05,3.9421513080596924
+Mechanical,Pair 2: ELU + MSE,7,Epoxy-1Fe-7Graphene,ImpactEnergy_kJm2,53.0,52.4426155090332
+Mechanical,Pair 2: ELU + MSE,7,Epoxy-1Fe-7Graphene,StorageModulus_GPa,6.9,6.581678867340088
+Mechanical,Pair 2: ELU + MSE,7,Epoxy-1Fe-7Graphene,LossModulus_MPa,465.0,453.9740295410156
+Mechanical,Pair 2: ELU + MSE,7,Epoxy-1Fe-7Graphene,Tg_C,64.0,59.0708122253418
+Mechanical,Pair 2: ELU + MSE,17,Epoxy-1FeMnSi-7CNT,ElasticModulus_GPa,3.9,3.761218309402466
+Mechanical,Pair 2: ELU + MSE,17,Epoxy-1FeMnSi-7CNT,ImpactEnergy_kJm2,49.0,49.275203704833984
+Mechanical,Pair 2: ELU + MSE,17,Epoxy-1FeMnSi-7CNT,StorageModulus_GPa,6.5,6.340235233306885
+Mechanical,Pair 2: ELU + MSE,17,Epoxy-1FeMnSi-7CNT,LossModulus_MPa,450.0,439.071533203125
+Mechanical,Pair 2: ELU + MSE,17,Epoxy-1FeMnSi-7CNT,Tg_C,59.0,52.25441360473633
+Mechanical,Pair 2: ELU + MSE,21,Epoxy-1FeNiCo-7CNT,ElasticModulus_GPa,4.2,3.8797738552093506
+Mechanical,Pair 2: ELU + MSE,21,Epoxy-1FeNiCo-7CNT,ImpactEnergy_kJm2,55.0,50.799556732177734
+Mechanical,Pair 2: ELU + MSE,21,Epoxy-1FeNiCo-7CNT,StorageModulus_GPa,6.6,6.418654918670654
+Mechanical,Pair 2: ELU + MSE,21,Epoxy-1FeNiCo-7CNT,LossModulus_MPa,444.0,442.68408203125
+Mechanical,Pair 2: ELU + MSE,21,Epoxy-1FeNiCo-7CNT,Tg_C,61.0,54.276580810546875
+Mechanical,Baseline: nearest tested sample,4,Epoxy-1Fe-7CNT,ElasticModulus_GPa,4.15,3.8
+Mechanical,Baseline: nearest tested sample,4,Epoxy-1Fe-7CNT,ImpactEnergy_kJm2,55.0,50.0
+Mechanical,Baseline: nearest tested sample,4,Epoxy-1Fe-7CNT,StorageModulus_GPa,6.9,6.5
+Mechanical,Baseline: nearest tested sample,4,Epoxy-1Fe-7CNT,LossModulus_MPa,470.0,440.0
+Mechanical,Baseline: nearest tested sample,4,Epoxy-1Fe-7CNT,Tg_C,67.0,61.0
+Mechanical,Baseline: nearest tested sample,7,Epoxy-1Fe-7Graphene,ElasticModulus_GPa,4.05,3.65
+Mechanical,Baseline: nearest tested sample,7,Epoxy-1Fe-7Graphene,ImpactEnergy_kJm2,53.0,51.0
+Mechanical,Baseline: nearest tested sample,7,Epoxy-1Fe-7Graphene,StorageModulus_GPa,6.9,6.4
+Mechanical,Baseline: nearest tested sample,7,Epoxy-1Fe-7Graphene,LossModulus_MPa,465.0,431.0
+Mechanical,Baseline: nearest tested sample,7,Epoxy-1Fe-7Graphene,Tg_C,64.0,59.0
+Mechanical,Baseline: nearest tested sample,17,Epoxy-1FeMnSi-7CNT,ElasticModulus_GPa,3.9,3.75
+Mechanical,Baseline: nearest tested sample,17,Epoxy-1FeMnSi-7CNT,ImpactEnergy_kJm2,49.0,48.0
+Mechanical,Baseline: nearest tested sample,17,Epoxy-1FeMnSi-7CNT,StorageModulus_GPa,6.5,6.3
+Mechanical,Baseline: nearest tested sample,17,Epoxy-1FeMnSi-7CNT,LossModulus_MPa,450.0,439.0
+Mechanical,Baseline: nearest tested sample,17,Epoxy-1FeMnSi-7CNT,Tg_C,59.0,50.0
+Mechanical,Baseline: nearest tested sample,21,Epoxy-1FeNiCo-7CNT,ElasticModulus_GPa,4.2,3.9
+Mechanical,Baseline: nearest tested sample,21,Epoxy-1FeNiCo-7CNT,ImpactEnergy_kJm2,55.0,51.0
+Mechanical,Baseline: nearest tested sample,21,Epoxy-1FeNiCo-7CNT,StorageModulus_GPa,6.6,6.4
+Mechanical,Baseline: nearest tested sample,21,Epoxy-1FeNiCo-7CNT,LossModulus_MPa,444.0,436.0
+Mechanical,Baseline: nearest tested sample,21,Epoxy-1FeNiCo-7CNT,Tg_C,61.0,52.0
+Mechanical,Baseline: ridge regression,4,Epoxy-1Fe-7CNT,ElasticModulus_GPa,4.15,3.899590071759512
+Mechanical,Baseline: ridge regression,4,Epoxy-1Fe-7CNT,ImpactEnergy_kJm2,55.0,49.72027771540216
+Mechanical,Baseline: ridge regression,4,Epoxy-1Fe-7CNT,StorageModulus_GPa,6.9,6.540256824819979
+Mechanical,Baseline: ridge regression,4,Epoxy-1Fe-7CNT,LossModulus_MPa,470.0,441.6001752359471
+Mechanical,Baseline: ridge regression,4,Epoxy-1Fe-7CNT,Tg_C,67.0,59.08402950701837
+Mechanical,Baseline: ridge regression,7,Epoxy-1Fe-7Graphene,ElasticModulus_GPa,4.05,4.207492306372558
+Mechanical,Baseline: ridge regression,7,Epoxy-1Fe-7Graphene,ImpactEnergy_kJm2,53.0,56.226988312605066
+Mechanical,Baseline: ridge regression,7,Epoxy-1Fe-7Graphene,StorageModulus_GPa,6.9,6.809964090114911
+Mechanical,Baseline: ridge regression,7,Epoxy-1Fe-7Graphene,LossModulus_MPa,465.0,464.5570910329109
+Mechanical,Baseline: ridge regression,7,Epoxy-1Fe-7Graphene,Tg_C,64.0,64.15807824742728
+Mechanical,Baseline: ridge regression,17,Epoxy-1FeMnSi-7CNT,ElasticModulus_GPa,3.9,3.8779433781840815
+Mechanical,Baseline: ridge regression,17,Epoxy-1FeMnSi-7CNT,ImpactEnergy_kJm2,49.0,50.41435041992656
+Mechanical,Baseline: ridge regression,17,Epoxy-1FeMnSi-7CNT,StorageModulus_GPa,6.5,6.441393057674222
+Mechanical,Baseline: ridge regression,17,Epoxy-1FeMnSi-7CNT,LossModulus_MPa,450.0,438.3006622659855
+Mechanical,Baseline: ridge regression,17,Epoxy-1FeMnSi-7CNT,Tg_C,59.0,54.29540719377214
+Mechanical,Baseline: ridge regression,21,Epoxy-1FeNiCo-7CNT,ElasticModulus_GPa,4.2,4.03690927477374
+Mechanical,Baseline: ridge regression,21,Epoxy-1FeNiCo-7CNT,ImpactEnergy_kJm2,55.0,52.32194117900247
+Mechanical,Baseline: ridge regression,21,Epoxy-1FeNiCo-7CNT,StorageModulus_GPa,6.6,6.5049794163100865
+Mechanical,Baseline: ridge regression,21,Epoxy-1FeNiCo-7CNT,LossModulus_MPa,444.0,440.84411661142
+Mechanical,Baseline: ridge regression,21,Epoxy-1FeNiCo-7CNT,Tg_C,61.0,56.83886153920668
+Mechanical,Baseline: log-saturating fit along the series,4,Epoxy-1Fe-7CNT,ElasticModulus_GPa,4.15,3.9420762822269384
+Mechanical,Baseline: log-saturating fit along the series,4,Epoxy-1Fe-7CNT,ImpactEnergy_kJm2,55.0,52.09530622052339
+Mechanical,Baseline: log-saturating fit along the series,4,Epoxy-1Fe-7CNT,StorageModulus_GPa,6.9,6.672219650851568
+Mechanical,Baseline: log-saturating fit along the series,4,Epoxy-1Fe-7CNT,LossModulus_MPa,470.0,446.67375795677856
+Mechanical,Baseline: log-saturating fit along the series,4,Epoxy-1Fe-7CNT,Tg_C,67.0,64.2715817991072
+Mechanical,Baseline: log-saturating fit along the series,7,Epoxy-1Fe-7Graphene,ElasticModulus_GPa,4.05,3.7353733462657495
+Mechanical,Baseline: log-saturating fit along the series,7,Epoxy-1Fe-7Graphene,ImpactEnergy_kJm2,53.0,52.93722458579991
+Mechanical,Baseline: log-saturating fit along the series,7,Epoxy-1Fe-7Graphene,StorageModulus_GPa,6.9,6.5420762822269385
+Mechanical,Baseline: log-saturating fit along the series,7,Epoxy-1Fe-7Graphene,LossModulus_MPa,465.0,434.501339459592
+Mechanical,Baseline: log-saturating fit along the series,7,Epoxy-1Fe-7Graphene,Tg_C,64.0,62.35798740806929
+Mechanical,Baseline: log-saturating fit along the series,17,Epoxy-1FeMnSi-7CNT,ElasticModulus_GPa,3.9,3.8468612292899946
+Mechanical,Baseline: log-saturating fit along the series,17,Epoxy-1FeMnSi-7CNT,ImpactEnergy_kJm2,49.0,48.97597708450029
+Mechanical,Baseline: log-saturating fit along the series,17,Epoxy-1FeMnSi-7CNT,StorageModulus_GPa,6.5,6.404765311026167
+Mechanical,Baseline: log-saturating fit along the series,17,Epoxy-1FeMnSi-7CNT,LossModulus_MPa,450.0,442.5730154853535
+Mechanical,Baseline: log-saturating fit along the series,17,Epoxy-1FeMnSi-7CNT,Tg_C,59.0,50.9612475012996
+Mechanical,Baseline: log-saturating fit along the series,21,Epoxy-1FeNiCo-7CNT,ElasticModulus_GPa,4.2,3.9817895449776795
+Mechanical,Baseline: log-saturating fit along the series,21,Epoxy-1FeNiCo-7CNT,ImpactEnergy_kJm2,55.0,51.8178954497768
+Mechanical,Baseline: log-saturating fit along the series,21,Epoxy-1FeNiCo-7CNT,StorageModulus_GPa,6.6,6.481789544977678
+Mechanical,Baseline: log-saturating fit along the series,21,Epoxy-1FeNiCo-7CNT,LossModulus_MPa,444.0,438.1669822462848
+Mechanical,Baseline: log-saturating fit along the series,21,Epoxy-1FeNiCo-7CNT,Tg_C,61.0,53.42076282226939

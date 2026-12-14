@@ -1,0 +1,15 @@
+Group,Mode,Property,Test_MAE,Too_low
+Mechanical,hard pick,ElasticModulus_GPa,0.09566700218435875,3
+Mechanical,hard pick,ImpactEnergy_kJm2,1.7309863606305633,2
+Mechanical,hard pick,StorageModulus_GPa,0.1354359126953104,4
+Mechanical,hard pick,LossModulus_MPa,13.094995219410706,4
+Mechanical,hard pick,Tg_C,3.932783183931422,4
+Mechanical,BMA,ElasticModulus_GPa,0.09127188601204705,3
+Mechanical,BMA,ImpactEnergy_kJm2,1.5598917612642857,2
+Mechanical,BMA,StorageModulus_GPa,0.13572219019335696,4
+Mechanical,BMA,LossModulus_MPa,12.392566992284657,4
+Mechanical,BMA,Tg_C,3.6361301931647514,4
+Electromagnetic,hard pick,Absorbance_dB,0.9353755143687499,2
+Electromagnetic,hard pick,Attenuation_S21_dB,2.352772440547735,3
+Electromagnetic,BMA,Absorbance_dB,0.9164649128288591,2
+Electromagnetic,BMA,Attenuation_S21_dB,2.1061613209507115,3

@@ -1,0 +1,5 @@
+Sample_ID,Composition,DFT simulated (GPa),DFT extrapolated (GPa),Elastic modulus (GPa) measured,Impact energy (kJ/m²) measured,Storage modulus (GPa) measured,Loss modulus (MPa) measured,Tg (°C) measured,Elastic modulus (GPa) predicted,Impact energy (kJ/m²) predicted,Storage modulus (GPa) predicted,Loss modulus (MPa) predicted,Tg (°C) predicted
+#4,Epoxy-1Fe-7CNT,8.18,8.19,4.15,55.0,6.9,470.0,67.0,4.094,51.746,6.719,458.623,62.507
+#7,Epoxy-1Fe-7Graphene,7.89,7.74,4.05,53.0,6.9,465.0,64.0,4.06,54.689,6.674,451.633,61.559
+#17,Epoxy-1FeMnSi-7CNT,7.69,7.49,3.9,49.0,6.5,450.0,59.0,3.855,50.176,6.42,436.295,53.892
+#21,Epoxy-1FeNiCo-7CNT,7.29,7.24,4.2,55.0,6.6,444.0,61.0,3.956,51.478,6.43,433.751,55.413

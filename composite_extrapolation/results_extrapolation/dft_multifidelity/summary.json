@@ -1,0 +1,49 @@
+{
+  "label": "Ridge + DFT modulus",
+  "group": "Mechanical",
+  "exploratory": true,
+  "architecture": "linear (ridge, alpha 1)",
+  "validation_A": 1.3763117322027965,
+  "validation_B": 0.5876910141032448,
+  "loocv_r2_target_like": 0.736273340714267,
+  "loocv_nrmse": 0.5103809581183774,
+  "inner_nrmse_A": 2.2422425062872158,
+  "series_forward_nrmse_B": 0.6650010700881123,
+  "test_nrmse": 0.5327070105371218,
+  "test_band_coverage": 1.0,
+  "test_mae": {
+    "ElasticModulus_GPa": 0.08884432886976679,
+    "ImpactEnergy_kJm2": 2.4103786784196366,
+    "StorageModulus_GPa": 0.16399006270432093,
+    "LossModulus_MPa": 12.174414203913528,
+    "Tg_C": 4.407253640143809
+  },
+  "ridge_without_dft": {
+    "validation_A": 1.2419245570872455,
+    "validation_B": 0.7543875624610396,
+    "loocv_r2_target_like": 0.5839201640883436,
+    "test_nrmse": 0.6519046109602817
+  },
+  "objectives": [
+    "ElasticModulus_GPa",
+    "ImpactEnergy_kJm2",
+    "Tg_C"
+  ],
+  "knee": {
+    "Series": "Fe-1CNT-xGraphene",
+    "Phase": "Fe",
+    "Loading_wt": 10.0,
+    "CNT_wt": 1.0,
+    "Graphene_wt": 10.0,
+    "ElasticModulus_GPa": 4.840988063045478,
+    "ImpactEnergy_kJm2": 62.09419749611103,
+    "Tg_C": 76.17575027844266,
+    "ElasticModulus_GPa_lo": 4.3058071589844245,
+    "ImpactEnergy_kJm2_lo": 57.306506247243824,
+    "Tg_C_lo": 68.84365426790866,
+    "ElasticModulus_GPa_hi": 5.376168967106531,
+    "ImpactEnergy_kJm2_hi": 66.88188874497823,
+    "Tg_C_hi": 83.50784628897667,
+    "Composition": "Epoxy-1Fe-1CNT-10Graphene"
+  }
+}

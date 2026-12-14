@@ -1,0 +1,130 @@
+{
+ "Ridge": {
+  "kind": "linear",
+  "settings": [
+   "alpha=0.1",
+   "alpha=1",
+   "alpha=10",
+   "alpha=100"
+  ]
+ },
+ "Lasso": {
+  "kind": "linear",
+  "settings": [
+   "alpha=0.001",
+   "alpha=0.01",
+   "alpha=0.1"
+  ]
+ },
+ "Elastic net": {
+  "kind": "linear",
+  "settings": [
+   "alpha=0.001",
+   "alpha=0.01",
+   "alpha=0.1"
+  ]
+ },
+ "Bayesian ridge": {
+  "kind": "linear",
+  "settings": [
+   "default"
+  ]
+ },
+ "PLS": {
+  "kind": "linear",
+  "settings": [
+   "components=1",
+   "components=2",
+   "components=3"
+  ]
+ },
+ "Huber": {
+  "kind": "linear",
+  "settings": [
+   "alpha=0.0001",
+   "alpha=1.0"
+  ]
+ },
+ "Linear SVR": {
+  "kind": "linear",
+  "settings": [
+   "C=0.1",
+   "C=1",
+   "C=10"
+  ]
+ },
+ "Kernel ridge (RBF)": {
+  "kind": "kernel",
+  "settings": [
+   "alpha=0.1,gamma=0.05",
+   "alpha=0.1,gamma=0.2",
+   "alpha=1,gamma=0.05",
+   "alpha=1,gamma=0.2"
+  ]
+ },
+ "Kernel ridge (poly 2)": {
+  "kind": "kernel",
+  "settings": [
+   "alpha=0.1",
+   "alpha=1",
+   "alpha=10"
+  ]
+ },
+ "SVR (RBF)": {
+  "kind": "kernel",
+  "settings": [
+   "C=1,eps=0.05",
+   "C=1,eps=0.2",
+   "C=10,eps=0.05",
+   "C=10,eps=0.2"
+  ]
+ },
+ "GP (RBF)": {
+  "kind": "kernel",
+  "settings": [
+   "ARD RBF + white noise, marginal likelihood"
+  ]
+ },
+ "GP (Matern 5/2)": {
+  "kind": "kernel",
+  "settings": [
+   "ARD Matern 5/2 + white noise, marginal likelihood"
+  ]
+ },
+ "k-nearest neighbours": {
+  "kind": "tree",
+  "settings": [
+   "k=2",
+   "k=3",
+   "k=5"
+  ]
+ },
+ "Decision tree": {
+  "kind": "tree",
+  "settings": [
+   "depth=2",
+   "depth=3"
+  ]
+ },
+ "Random forest": {
+  "kind": "tree",
+  "settings": [
+   "min_leaf=1",
+   "min_leaf=3"
+  ]
+ },
+ "Extra trees": {
+  "kind": "tree",
+  "settings": [
+   "min_leaf=1",
+   "min_leaf=3"
+  ]
+ },
+ "Gradient boosting": {
+  "kind": "tree",
+  "settings": [
+   "lr=0.05",
+   "lr=0.2"
+  ]
+ }
+}

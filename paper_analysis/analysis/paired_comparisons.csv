@@ -1,0 +1,10 @@
+Group,A,B,A_better_share,Diff_2.5,Diff_97.5
+Electromagnetic,Gaussian process,Ridge regression,0.8515625,-0.021745483454454446,0.00456806001986565
+Electromagnetic,Ridge regression,E2 residual NN (Tanh+MSE),1.0,-0.11521608117504717,-0.017845119170445567
+Electromagnetic,Gaussian process,E2 residual NN (Tanh+MSE),1.0,-0.11093374157576152,-0.039590602624899995
+Electromagnetic,Two-regime (nested),Gaussian process,0.99609375,-0.11630251422400928,-0.003141008712000723
+Mechanical,Ridge regression,M1 plain NN,0.72265625,-0.2583513292831679,0.08875981488634288
+Mechanical,M2 linear path + NN,Ridge regression,0.7421875,-0.200155038368947,0.10600594273960662
+Mechanical,M2 linear path + NN,M1 plain NN,1.0,-0.14988678027437313,-0.09696780092262225
+Mechanical,M3 Halpin-Tsai + NN,M2 linear path + NN,1.0,-0.08642182880284727,-0.017522026312607353
+Mechanical,Multiplicative (nested),M5 pooled ridge,0.95703125,-0.10023999457095062,0.003295912994266348

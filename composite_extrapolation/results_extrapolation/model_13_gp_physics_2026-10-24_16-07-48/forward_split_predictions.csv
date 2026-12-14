@@ -1,0 +1,113 @@
+Group,Model,Sample_ID,Composition,Target,Measured,Predicted
+Electromagnetic,Pair 1: GP + physics mean,4,Epoxy-1Fe-7CNT,Absorbance_dB,32.0,28.777120957939275
+Electromagnetic,Pair 1: GP + physics mean,4,Epoxy-1Fe-7CNT,Attenuation_S21_dB,63.0,57.04639189219444
+Electromagnetic,Pair 1: GP + physics mean,7,Epoxy-1Fe-7Graphene,Absorbance_dB,30.0,28.497795862633858
+Electromagnetic,Pair 1: GP + physics mean,7,Epoxy-1Fe-7Graphene,Attenuation_S21_dB,59.0,57.811746374567875
+Electromagnetic,Pair 1: GP + physics mean,17,Epoxy-1FeMnSi-7CNT,Absorbance_dB,30.0,27.187719009009143
+Electromagnetic,Pair 1: GP + physics mean,17,Epoxy-1FeMnSi-7CNT,Attenuation_S21_dB,59.0,54.240890726093326
+Electromagnetic,Pair 1: GP + physics mean,21,Epoxy-1FeNiCo-7CNT,Absorbance_dB,29.0,28.854010044622747
+Electromagnetic,Pair 1: GP + physics mean,21,Epoxy-1FeNiCo-7CNT,Attenuation_S21_dB,60.0,56.90698448912272
+Electromagnetic,Pair 2: GP + constant mean,4,Epoxy-1Fe-7CNT,Absorbance_dB,32.0,29.174370481997386
+Electromagnetic,Pair 2: GP + constant mean,4,Epoxy-1Fe-7CNT,Attenuation_S21_dB,63.0,58.89067824394927
+Electromagnetic,Pair 2: GP + constant mean,7,Epoxy-1Fe-7Graphene,Absorbance_dB,30.0,29.535216028055043
+Electromagnetic,Pair 2: GP + constant mean,7,Epoxy-1Fe-7Graphene,Attenuation_S21_dB,59.0,59.440913879636184
+Electromagnetic,Pair 2: GP + constant mean,17,Epoxy-1FeMnSi-7CNT,Absorbance_dB,30.0,27.191357222701505
+Electromagnetic,Pair 2: GP + constant mean,17,Epoxy-1FeMnSi-7CNT,Attenuation_S21_dB,59.0,54.57133120920706
+Electromagnetic,Pair 2: GP + constant mean,21,Epoxy-1FeNiCo-7CNT,Absorbance_dB,29.0,28.617187905548267
+Electromagnetic,Pair 2: GP + constant mean,21,Epoxy-1FeNiCo-7CNT,Attenuation_S21_dB,60.0,56.91123298139731
+Electromagnetic,Pair 3: physics curve + no correction,4,Epoxy-1Fe-7CNT,Absorbance_dB,32.0,28.77676451016949
+Electromagnetic,Pair 3: physics curve + no correction,4,Epoxy-1Fe-7CNT,Attenuation_S21_dB,63.0,57.04560886887516
+Electromagnetic,Pair 3: physics curve + no correction,7,Epoxy-1Fe-7Graphene,Absorbance_dB,30.0,30.143672095999097
+Electromagnetic,Pair 3: physics curve + no correction,7,Epoxy-1Fe-7Graphene,Attenuation_S21_dB,59.0,58.068871486224594
+Electromagnetic,Pair 3: physics curve + no correction,17,Epoxy-1FeMnSi-7CNT,Absorbance_dB,30.0,27.187362561239357
+Electromagnetic,Pair 3: physics curve + no correction,17,Epoxy-1FeMnSi-7CNT,Attenuation_S21_dB,59.0,54.24010770277405
+Electromagnetic,Pair 3: physics curve + no correction,21,Epoxy-1FeNiCo-7CNT,Absorbance_dB,29.0,28.85365359685296
+Electromagnetic,Pair 3: physics curve + no correction,21,Epoxy-1FeNiCo-7CNT,Attenuation_S21_dB,60.0,56.90620146580344
+Electromagnetic,Baseline: ridge regression,4,Epoxy-1Fe-7CNT,Absorbance_dB,32.0,29.64356486701172
+Electromagnetic,Baseline: ridge regression,4,Epoxy-1Fe-7CNT,Attenuation_S21_dB,63.0,57.00336655236665
+Electromagnetic,Baseline: ridge regression,7,Epoxy-1Fe-7Graphene,Absorbance_dB,30.0,30.793123497720376
+Electromagnetic,Baseline: ridge regression,7,Epoxy-1Fe-7Graphene,Attenuation_S21_dB,59.0,59.94661863352237
+Electromagnetic,Baseline: ridge regression,17,Epoxy-1FeMnSi-7CNT,Absorbance_dB,30.0,27.608699011344036
+Electromagnetic,Baseline: ridge regression,17,Epoxy-1FeMnSi-7CNT,Attenuation_S21_dB,59.0,54.057537624152815
+Electromagnetic,Baseline: ridge regression,21,Epoxy-1FeNiCo-7CNT,Absorbance_dB,29.0,29.198357977240626
+Electromagnetic,Baseline: ridge regression,21,Epoxy-1FeNiCo-7CNT,Attenuation_S21_dB,60.0,56.600991969587355
+Mechanical,Pair 1: GP + physics mean,4,Epoxy-1Fe-7CNT,ElasticModulus_GPa,4.15,4.107906882264062
+Mechanical,Pair 1: GP + physics mean,4,Epoxy-1Fe-7CNT,ImpactEnergy_kJm2,55.0,49.72027771540216
+Mechanical,Pair 1: GP + physics mean,4,Epoxy-1Fe-7CNT,StorageModulus_GPa,6.9,6.874337542996468
+Mechanical,Pair 1: GP + physics mean,4,Epoxy-1Fe-7CNT,LossModulus_MPa,470.0,441.6001752359471
+Mechanical,Pair 1: GP + physics mean,4,Epoxy-1Fe-7CNT,Tg_C,67.0,61.72115256907615
+Mechanical,Pair 1: GP + physics mean,7,Epoxy-1Fe-7Graphene,ElasticModulus_GPa,4.05,4.191697213048921
+Mechanical,Pair 1: GP + physics mean,7,Epoxy-1Fe-7Graphene,ImpactEnergy_kJm2,53.0,54.360806296985515
+Mechanical,Pair 1: GP + physics mean,7,Epoxy-1Fe-7Graphene,StorageModulus_GPa,6.9,6.758358615893914
+Mechanical,Pair 1: GP + physics mean,7,Epoxy-1Fe-7Graphene,LossModulus_MPa,465.0,444.3623795232556
+Mechanical,Pair 1: GP + physics mean,7,Epoxy-1Fe-7Graphene,Tg_C,64.0,64.64836507016096
+Mechanical,Pair 1: GP + physics mean,17,Epoxy-1FeMnSi-7CNT,ElasticModulus_GPa,3.9,4.076394052917676
+Mechanical,Pair 1: GP + physics mean,17,Epoxy-1FeMnSi-7CNT,ImpactEnergy_kJm2,49.0,50.41435041992656
+Mechanical,Pair 1: GP + physics mean,17,Epoxy-1FeMnSi-7CNT,StorageModulus_GPa,6.5,6.697520865213441
+Mechanical,Pair 1: GP + physics mean,17,Epoxy-1FeMnSi-7CNT,LossModulus_MPa,450.0,438.3006622659855
+Mechanical,Pair 1: GP + physics mean,17,Epoxy-1FeMnSi-7CNT,Tg_C,59.0,53.05526936942855
+Mechanical,Pair 1: GP + physics mean,21,Epoxy-1FeNiCo-7CNT,ElasticModulus_GPa,4.2,4.274568177303385
+Mechanical,Pair 1: GP + physics mean,21,Epoxy-1FeNiCo-7CNT,ImpactEnergy_kJm2,55.0,52.32194117900247
+Mechanical,Pair 1: GP + physics mean,21,Epoxy-1FeNiCo-7CNT,StorageModulus_GPa,6.6,6.771361093971246
+Mechanical,Pair 1: GP + physics mean,21,Epoxy-1FeNiCo-7CNT,LossModulus_MPa,444.0,440.84411661142
+Mechanical,Pair 1: GP + physics mean,21,Epoxy-1FeNiCo-7CNT,Tg_C,61.0,54.89872607790802
+Mechanical,Pair 2: GP + constant mean,4,Epoxy-1Fe-7CNT,ElasticModulus_GPa,4.15,3.775414131258908
+Mechanical,Pair 2: GP + constant mean,4,Epoxy-1Fe-7CNT,ImpactEnergy_kJm2,55.0,49.82224071356975
+Mechanical,Pair 2: GP + constant mean,4,Epoxy-1Fe-7CNT,StorageModulus_GPa,6.9,6.467921043303263
+Mechanical,Pair 2: GP + constant mean,4,Epoxy-1Fe-7CNT,LossModulus_MPa,470.0,441.87629570033766
+Mechanical,Pair 2: GP + constant mean,4,Epoxy-1Fe-7CNT,Tg_C,67.0,60.116407744562856
+Mechanical,Pair 2: GP + constant mean,7,Epoxy-1Fe-7Graphene,ElasticModulus_GPa,4.05,3.7705116877102953
+Mechanical,Pair 2: GP + constant mean,7,Epoxy-1Fe-7Graphene,ImpactEnergy_kJm2,53.0,53.09023432580673
+Mechanical,Pair 2: GP + constant mean,7,Epoxy-1Fe-7Graphene,StorageModulus_GPa,6.9,6.507326677367163
+Mechanical,Pair 2: GP + constant mean,7,Epoxy-1Fe-7Graphene,LossModulus_MPa,465.0,433.74987252708263
+Mechanical,Pair 2: GP + constant mean,7,Epoxy-1Fe-7Graphene,Tg_C,64.0,64.57433423263772
+Mechanical,Pair 2: GP + constant mean,17,Epoxy-1FeMnSi-7CNT,ElasticModulus_GPa,3.9,3.75828541460391
+Mechanical,Pair 2: GP + constant mean,17,Epoxy-1FeMnSi-7CNT,ImpactEnergy_kJm2,49.0,48.09428617377079
+Mechanical,Pair 2: GP + constant mean,17,Epoxy-1FeMnSi-7CNT,StorageModulus_GPa,6.5,6.33419228284431
+Mechanical,Pair 2: GP + constant mean,17,Epoxy-1FeMnSi-7CNT,LossModulus_MPa,450.0,441.87269516261705
+Mechanical,Pair 2: GP + constant mean,17,Epoxy-1FeMnSi-7CNT,Tg_C,59.0,51.22360136772222
+Mechanical,Pair 2: GP + constant mean,21,Epoxy-1FeNiCo-7CNT,ElasticModulus_GPa,4.2,3.8633000671568953
+Mechanical,Pair 2: GP + constant mean,21,Epoxy-1FeNiCo-7CNT,ImpactEnergy_kJm2,55.0,50.84707273287849
+Mechanical,Pair 2: GP + constant mean,21,Epoxy-1FeNiCo-7CNT,StorageModulus_GPa,6.6,6.388885471582063
+Mechanical,Pair 2: GP + constant mean,21,Epoxy-1FeNiCo-7CNT,LossModulus_MPa,444.0,441.8674583777083
+Mechanical,Pair 2: GP + constant mean,21,Epoxy-1FeNiCo-7CNT,Tg_C,61.0,52.25280602670145
+Mechanical,Pair 3: physics curve + no correction,4,Epoxy-1Fe-7CNT,ElasticModulus_GPa,4.15,4.1055049829677035
+Mechanical,Pair 3: physics curve + no correction,4,Epoxy-1Fe-7CNT,ImpactEnergy_kJm2,55.0,49.72027771540216
+Mechanical,Pair 3: physics curve + no correction,4,Epoxy-1Fe-7CNT,StorageModulus_GPa,6.9,6.87331600672161
+Mechanical,Pair 3: physics curve + no correction,4,Epoxy-1Fe-7CNT,LossModulus_MPa,470.0,441.6001752359471
+Mechanical,Pair 3: physics curve + no correction,4,Epoxy-1Fe-7CNT,Tg_C,67.0,59.08402950701837
+Mechanical,Pair 3: physics curve + no correction,7,Epoxy-1Fe-7Graphene,ElasticModulus_GPa,4.05,4.5529127420404025
+Mechanical,Pair 3: physics curve + no correction,7,Epoxy-1Fe-7Graphene,ImpactEnergy_kJm2,53.0,56.226988312605066
+Mechanical,Pair 3: physics curve + no correction,7,Epoxy-1Fe-7Graphene,StorageModulus_GPa,6.9,7.118162390141456
+Mechanical,Pair 3: physics curve + no correction,7,Epoxy-1Fe-7Graphene,LossModulus_MPa,465.0,464.5570910329109
+Mechanical,Pair 3: physics curve + no correction,7,Epoxy-1Fe-7Graphene,Tg_C,64.0,64.15807824742728
+Mechanical,Pair 3: physics curve + no correction,17,Epoxy-1FeMnSi-7CNT,ElasticModulus_GPa,3.9,4.073992153621318
+Mechanical,Pair 3: physics curve + no correction,17,Epoxy-1FeMnSi-7CNT,ImpactEnergy_kJm2,49.0,50.41435041992656
+Mechanical,Pair 3: physics curve + no correction,17,Epoxy-1FeMnSi-7CNT,StorageModulus_GPa,6.5,6.696499328938583
+Mechanical,Pair 3: physics curve + no correction,17,Epoxy-1FeMnSi-7CNT,LossModulus_MPa,450.0,438.3006622659855
+Mechanical,Pair 3: physics curve + no correction,17,Epoxy-1FeMnSi-7CNT,Tg_C,59.0,54.29540719377214
+Mechanical,Pair 3: physics curve + no correction,21,Epoxy-1FeNiCo-7CNT,ElasticModulus_GPa,4.2,4.272166278007027
+Mechanical,Pair 3: physics curve + no correction,21,Epoxy-1FeNiCo-7CNT,ImpactEnergy_kJm2,55.0,52.32194117900247
+Mechanical,Pair 3: physics curve + no correction,21,Epoxy-1FeNiCo-7CNT,StorageModulus_GPa,6.6,6.770339557696388
+Mechanical,Pair 3: physics curve + no correction,21,Epoxy-1FeNiCo-7CNT,LossModulus_MPa,444.0,440.84411661142
+Mechanical,Pair 3: physics curve + no correction,21,Epoxy-1FeNiCo-7CNT,Tg_C,61.0,56.83886153920668
+Mechanical,Baseline: ridge regression,4,Epoxy-1Fe-7CNT,ElasticModulus_GPa,4.15,3.899590071759512
+Mechanical,Baseline: ridge regression,4,Epoxy-1Fe-7CNT,ImpactEnergy_kJm2,55.0,49.72027771540216
+Mechanical,Baseline: ridge regression,4,Epoxy-1Fe-7CNT,StorageModulus_GPa,6.9,6.540256824819979
+Mechanical,Baseline: ridge regression,4,Epoxy-1Fe-7CNT,LossModulus_MPa,470.0,441.6001752359471
+Mechanical,Baseline: ridge regression,4,Epoxy-1Fe-7CNT,Tg_C,67.0,59.08402950701837
+Mechanical,Baseline: ridge regression,7,Epoxy-1Fe-7Graphene,ElasticModulus_GPa,4.05,4.207492306372558
+Mechanical,Baseline: ridge regression,7,Epoxy-1Fe-7Graphene,ImpactEnergy_kJm2,53.0,56.226988312605066
+Mechanical,Baseline: ridge regression,7,Epoxy-1Fe-7Graphene,StorageModulus_GPa,6.9,6.809964090114911
+Mechanical,Baseline: ridge regression,7,Epoxy-1Fe-7Graphene,LossModulus_MPa,465.0,464.5570910329109
+Mechanical,Baseline: ridge regression,7,Epoxy-1Fe-7Graphene,Tg_C,64.0,64.15807824742728
+Mechanical,Baseline: ridge regression,17,Epoxy-1FeMnSi-7CNT,ElasticModulus_GPa,3.9,3.8779433781840815
+Mechanical,Baseline: ridge regression,17,Epoxy-1FeMnSi-7CNT,ImpactEnergy_kJm2,49.0,50.41435041992656
+Mechanical,Baseline: ridge regression,17,Epoxy-1FeMnSi-7CNT,StorageModulus_GPa,6.5,6.441393057674222
+Mechanical,Baseline: ridge regression,17,Epoxy-1FeMnSi-7CNT,LossModulus_MPa,450.0,438.3006622659855
+Mechanical,Baseline: ridge regression,17,Epoxy-1FeMnSi-7CNT,Tg_C,59.0,54.29540719377214
+Mechanical,Baseline: ridge regression,21,Epoxy-1FeNiCo-7CNT,ElasticModulus_GPa,4.2,4.03690927477374
+Mechanical,Baseline: ridge regression,21,Epoxy-1FeNiCo-7CNT,ImpactEnergy_kJm2,55.0,52.32194117900247
+Mechanical,Baseline: ridge regression,21,Epoxy-1FeNiCo-7CNT,StorageModulus_GPa,6.6,6.5049794163100865
+Mechanical,Baseline: ridge regression,21,Epoxy-1FeNiCo-7CNT,LossModulus_MPa,444.0,440.84411661142
+Mechanical,Baseline: ridge regression,21,Epoxy-1FeNiCo-7CNT,Tg_C,61.0,56.83886153920668
