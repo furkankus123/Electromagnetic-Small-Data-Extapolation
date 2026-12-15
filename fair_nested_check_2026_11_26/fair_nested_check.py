@@ -1,6 +1,4 @@
-"""Fair, nested re-evaluation of the ChatGPT model families in composite_full_model_2026_11_25.
-
-Rules (declared before scoring):
+"""Rules (declared before scoring):
   * One fixed candidate grid per group, taken from the settings those folders themselves used
     (their BMA lists / exploration), not from the test ranking.
   * Inside every outer fold, each property picks its setting using ONLY that fold's training
