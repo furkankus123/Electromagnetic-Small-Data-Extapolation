@@ -1,6 +1,6 @@
-# Validation Misleads Extrapolation in Small-Data Nanocomposite Models
+# When Validation Misleads Extrapolation: Physics-Structured Surrogates for Small-Data Epoxy–Carbon–Magnetic Nanocomposites
 
-Code and data for the ICMLT 2027 paper. Twenty-one epoxy composites with 1 wt% Fe, FeMnSi or FeNiCo
+Code and data for the ICMLT 2027 paper (F. Kuş, Z. Kuş, İ. Mutlu). Twenty-one epoxy composites with 1 wt% Fe, FeMnSi or FeNiCo
 and 0–7 wt% single-walled carbon nanotubes (CNT) and graphene. Models are trained on the 17 samples
 at ≤6 wt% carbon and tested on the four 7 wt% samples (#4, #7, #17, #21). Electromagnetic (EM) and
 mechanical properties are modelled and scored separately.
@@ -24,7 +24,7 @@ not standard shielding effectiveness. Copies or subsets of this table sit in the
 
 | Paper item | Script | Hardware / time |
 |---|---|---|
-| E1–E3 networks, M1, ridge (Scheme A selection) | `composite_extrapolation/extrapolation_study.py` with `EXTRAP_MODEL=model_4_three_seeds` | GPU, about 1.5 h |
+| E1–E3 networks, M1, ridge (Scheme A selection) | `composite_extrapolation/extrapolation_study.py` with `EXTRAP_MODEL=model_4_three_seeds` | GPU, about 4 h |
 | M2 linear path + network | same, `EXTRAP_MODEL=model_5_mech_linear_skip` | GPU |
 | M3 Halpin–Tsai + network | same, `EXTRAP_MODEL=model_8_mech_halpin_tsai` | GPU |
 | Gaussian process, percolation curve | same, `EXTRAP_MODEL=model_13_gp_physics` (runs `gp_physics.py`) | needs PyTorch installed |
@@ -35,12 +35,13 @@ not standard shielding effectiveness. Copies or subsets of this table sit in the
 | 17-family screen (51 variants), Fig. 3 | `paper_analysis/analysis/screen_17_families.py` | CPU, minutes |
 | Bootstrap intervals, paired win-shares, rank correlations | `paper_analysis/analysis/test_uncertainty.py` | CPU, minutes |
 | Figures 1 and 3 | `paper_analysis/make_figures.py` | CPU, seconds |
+| Figure 2 (M1–M4 curves along Fe + 1 wt% CNT + graphene) | `paper_analysis/make_fig2.py` | CPU, seconds |
 
 `composite_extrapolation/model_configs.py` lists every model version and its settings.
 `run_queue.py` (or `run_pipeline.bat` on Windows) runs all versions in sequence and resumes after an
 interruption. `EXTRAP_QUICK=1` runs a fast smoke test.
 
-The saved test predictions of the trained networks are included under
+The saved test predictions and the 0–10 wt% prediction curves (M1–M4) of the trained models are included under
 `composite_extrapolation/results_extrapolation/`, so the uncertainty analysis and the figures run
 without retraining.
 
@@ -52,11 +53,13 @@ cd paper_analysis/analysis
 python test_uncertainty.py        # writes test_score_intervals.csv, paired_comparisons.csv, rank_correlations.csv
 python screen_17_families.py      # writes screen_17_families.csv
 cd ..
-python make_figures.py            # writes figures/
+python make_figures.py            # writes figures/ (Figs. 1, 3)
+python make_fig2.py               # writes figures/fig_mech_curves.png (Fig. 2)
 ```
 
 The network study needs PyTorch (see `requirements.txt`); it was run with Python 3.12, PyTorch 2.6
-(CUDA 12.4) on one RTX 4070. The CPU analyses were run with Python 3.13.
+(CUDA 12.4) and scikit-learn 1.9 on one RTX 4070. All seeds derive from a master seed of 42, so a rerun
+gives the same numbers. The CPU analyses were run with Python 3.13.
 
 ## Layout
 
@@ -68,3 +71,7 @@ fair_nested_check_2026_11_26/     nested re-selection of those models on a pre-d
 mechanical_adaptive_pooling_test/ M5 pooled-loading ridge
 paper_analysis/                   uncertainty analysis, 17-family screen, figures
 ```
+
+## License
+
+MIT (see `LICENSE`).

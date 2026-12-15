@@ -85,5 +85,5 @@ fig.tight_layout()
 fig.savefig(OUT / "fig_val_vs_test.png", dpi=300)
 plt.close(fig)
 
-# Fig. 2 (fig_mech_curves.png, predicted mechanical curves) is shipped ready-made in figures/.
+# Fig. 2 (fig_mech_curves.png, predicted mechanical curves) is drawn by make_fig2.py.
 print("figures written to", OUT)
